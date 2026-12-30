@@ -6,11 +6,11 @@ import base64, json, sys, time
 from pathlib import Path
 import numpy as np, pandas as pd, torch
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
-from rankin20 import response_net as R
-from rankin20.calibrate import chance, fit_known
-from rankin20.engine import Engine
-from rankin20.evaluate import score
-from rankin20.exam import load_enem
+from truescore import response_net as R
+from truescore.calibrate import chance, fit_known
+from truescore.engine import Engine
+from truescore.evaluate import score
+from truescore.exam import load_enem
 
 AREA = {"LC": 0, "CH": 1, "CN": 2, "MT": 3}; SUBJ = ["Languages", "Humanities", "Science", "Maths"]
 b64 = lambda a: base64.b64encode(a.tobytes()).decode()

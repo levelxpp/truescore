@@ -8,9 +8,9 @@ import json, sys, time
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from rankin20.evaluate import score
-from rankin20.exam import load_enem, load_pisa
-from rankin20.train import train
+from truescore.evaluate import score
+from truescore.exam import load_enem, load_pisa
+from truescore.train import train
 
 STOPS = (5, 10, 15, 20, 30)
 mean = lambda rs: {k: round(float(np.mean([r[k] for r in rs])), 4) for k in rs[0]}

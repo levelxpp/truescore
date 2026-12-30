@@ -1,4 +1,4 @@
-/* Rank in 20, the whole engine in the browser. Same maths as the Python package; tests compare the two. */
+/* TrueScore, the whole engine in the browser. Same maths as the Python package; tests compare the two. */
 (function (root) {
   "use strict";
   const GRID = Array.from({ length: 31 }, (_, i) => -4.5 + 0.3 * i);
@@ -88,5 +88,5 @@
     if (X.length < 100) throw new BadData(`Only ${X.length} usable students. At least 100 are needed; 500 is much better.`); if (names.length < 10) throw new BadData(`Only ${names.length} usable questions. At least 10 are needed.`);
     const subj = names.map(n => n.includes(":") ? n.split(":")[0].trim() : "All"), areas = [...new Set(subj)]; return { X, names, area: subj.map(s => areas.indexOf(s)), areas, score: sc >= 0 ? score : null, notes }; }
   const api = { Engine, train, simulate, judge, readAnswers, parseCSV, BadData, rng, marks, quantile, mean, chance };
-  if (typeof module !== "undefined") module.exports = api; else root.RankIn20 = api;
+  if (typeof module !== "undefined") module.exports = api; else root.TrueScore = api;
 })(typeof window !== "undefined" ? window : globalThis);

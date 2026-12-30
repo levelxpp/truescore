@@ -2,11 +2,11 @@ import json, subprocess, sys
 from pathlib import Path
 import numpy as np, pandas as pd, pytest
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
-from rankin20.calibrate import chance, fit_known, fit_unknown
-from rankin20.engine import Engine
-from rankin20.evaluate import holdout, score
-from rankin20.exam import BadData, Exam, load_csv
-from rankin20.train import join_subjects, train
+from truescore.calibrate import chance, fit_known, fit_unknown
+from truescore.engine import Engine
+from truescore.evaluate import holdout, score
+from truescore.exam import BadData, Exam, load_csv
+from truescore.train import join_subjects, train
 
 SAMPLE = ROOT / "docs/data/sample-exam.csv"
 
@@ -69,5 +69,5 @@ def test_every_demo_question_is_well_formed():
 
 
 def test_command_line(tmp_path):
-    out = tmp_path / "t.json"; r = subprocess.run([sys.executable, "-m", "rankin20", "train", str(SAMPLE), "--out", str(out)], cwd=ROOT, capture_output=True, text=True); assert r.returncode == 0, r.stderr
+    out = tmp_path / "t.json"; r = subprocess.run([sys.executable, "-m", "truescore", "train", str(SAMPLE), "--out", str(out)], cwd=ROOT, capture_output=True, text=True); assert r.returncode == 0, r.stderr
     d = json.loads(out.read_text()); assert len(d["P"]) == len(d["names"]) and "match" in r.stdout

@@ -8,8 +8,8 @@ import json, sys
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
-from rankin20.calibrate import sig
-from rankin20.exam import load_enem
+from truescore.calibrate import sig
+from truescore.exam import load_enem
 
 
 def main(data):

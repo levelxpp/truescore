@@ -9,10 +9,10 @@ import json, sys, time
 from pathlib import Path
 import numpy as np, torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from rankin20 import response_net as R
-from rankin20.engine import Engine
-from rankin20.evaluate import score
-from rankin20.exam import load_enem
+from truescore import response_net as R
+from truescore.engine import Engine
+from truescore.evaluate import score
+from truescore.exam import load_enem
 
 STOPS = (5, 10, 15, 20, 25, 30, 45)
 

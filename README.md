@@ -1,4 +1,6 @@
-# Rank in 20
+# TrueScore
+
+[Live website](https://levelxpp.github.io/truescore/)
 
 **Answer 20 questions and see your score in a 180-question exam.** The test picks every question from what the last answers showed. It is built on the records of 59 million students of Brazil's national exam (ENEM): a network learnt from 86 million of their answers, and every test year was one it had never seen. The same code trains on any other exam from one CSV file, in the browser, in about ten seconds.
 
@@ -42,7 +44,7 @@ What the tests showed:
 
 ```bash
 pip install -r requirements.txt
-python -m rankin20 train docs/data/sample-exam.csv --out my-test.json
+python -m truescore train docs/data/sample-exam.csv --out my-test.json
 ```
 
 One row per student, one column per question (1 right, 0 wrong, empty not given), optional `score`, subjects as `Physics: Q1`. The website does the same without installing anything. `my-test.json` opens there under "Open a saved test".
