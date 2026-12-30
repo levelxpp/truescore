@@ -1,0 +1,220 @@
+{
+ "all four subjects": {
+  "5": {
+   "match": 0.8576,
+   "match_low": 0.8516,
+   "match_high": 0.8633,
+   "avg_error": 30.32,
+   "bias": 1.6,
+   "rank_error": 11.77,
+   "in_range": 76.4,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "10": {
+   "match": 0.9246,
+   "match_low": 0.9209,
+   "match_high": 0.9276,
+   "avg_error": 22.34,
+   "bias": 0.08,
+   "rank_error": 8.63,
+   "in_range": 77.9,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "15": {
+   "match": 0.9525,
+   "match_low": 0.9503,
+   "match_high": 0.9545,
+   "avg_error": 17.95,
+   "bias": -0.33,
+   "rank_error": 6.91,
+   "in_range": 80.2,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "20": {
+   "match": 0.9654,
+   "match_low": 0.9639,
+   "match_high": 0.9669,
+   "avg_error": 15.42,
+   "bias": -0.34,
+   "rank_error": 5.92,
+   "in_range": 82.2,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "25": {
+   "match": 0.9731,
+   "match_low": 0.972,
+   "match_high": 0.9743,
+   "avg_error": 13.54,
+   "bias": -0.51,
+   "rank_error": 5.19,
+   "in_range": 84.3,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "30": {
+   "match": 0.9789,
+   "match_low": 0.9781,
+   "match_high": 0.9799,
+   "avg_error": 12.1,
+   "bias": -0.59,
+   "rank_error": 4.64,
+   "in_range": 86.6,
+   "spread": 75.4,
+   "students": 10000
+  }
+ },
+ "without languages": {
+  "5": {
+   "match": 0.8498,
+   "match_low": 0.8444,
+   "match_high": 0.8558,
+   "avg_error": 31.08,
+   "bias": -1.7,
+   "rank_error": 12.16,
+   "in_range": 76.5,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "10": {
+   "match": 0.9198,
+   "match_low": 0.9159,
+   "match_high": 0.9231,
+   "avg_error": 23.07,
+   "bias": -3.55,
+   "rank_error": 8.97,
+   "in_range": 78.8,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "15": {
+   "match": 0.9468,
+   "match_low": 0.9445,
+   "match_high": 0.9488,
+   "avg_error": 19.14,
+   "bias": -3.9,
+   "rank_error": 7.4,
+   "in_range": 81.2,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "20": {
+   "match": 0.9604,
+   "match_low": 0.9587,
+   "match_high": 0.962,
+   "avg_error": 16.74,
+   "bias": -4.12,
+   "rank_error": 6.46,
+   "in_range": 83.3,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "25": {
+   "match": 0.9682,
+   "match_low": 0.967,
+   "match_high": 0.9696,
+   "avg_error": 15.08,
+   "bias": -4.23,
+   "rank_error": 5.82,
+   "in_range": 85.8,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "30": {
+   "match": 0.9734,
+   "match_low": 0.9723,
+   "match_high": 0.9746,
+   "avg_error": 13.92,
+   "bias": -4.18,
+   "rank_error": 5.37,
+   "in_range": 87.0,
+   "spread": 75.4,
+   "students": 10000
+  }
+ },
+ "maths and science only": {
+  "5": {
+   "match": 0.841,
+   "match_low": 0.8346,
+   "match_high": 0.8469,
+   "avg_error": 31.96,
+   "bias": 0.11,
+   "rank_error": 12.57,
+   "in_range": 77.9,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "10": {
+   "match": 0.8971,
+   "match_low": 0.8934,
+   "match_high": 0.901,
+   "avg_error": 26.28,
+   "bias": -1.0,
+   "rank_error": 10.43,
+   "in_range": 80.1,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "15": {
+   "match": 0.9166,
+   "match_low": 0.9135,
+   "match_high": 0.9197,
+   "avg_error": 23.97,
+   "bias": -1.24,
+   "rank_error": 9.56,
+   "in_range": 81.4,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "20": {
+   "match": 0.9272,
+   "match_low": 0.9244,
+   "match_high": 0.9299,
+   "avg_error": 22.58,
+   "bias": -1.06,
+   "rank_error": 9.03,
+   "in_range": 82.5,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "25": {
+   "match": 0.9333,
+   "match_low": 0.9307,
+   "match_high": 0.9357,
+   "avg_error": 21.71,
+   "bias": -1.13,
+   "rank_error": 8.7,
+   "in_range": 83.5,
+   "spread": 75.4,
+   "students": 10000
+  },
+  "30": {
+   "match": 0.9372,
+   "match_low": 0.9348,
+   "match_high": 0.9395,
+   "avg_error": 21.17,
+   "bias": -1.26,
+   "rank_error": 8.5,
+   "in_range": 83.9,
+   "spread": 75.4,
+   "students": 10000
+  }
+ },
+ "other_half": {
+  "chosen_20": 0.8856,
+  "random_20": 0.8168,
+  "all_questions_of_pool": 0.8946,
+  "pool_size": 88
+ },
+ "about": {
+  "learnt_from": "2009-2023",
+  "answers": 85860000,
+  "tested_on": 2024,
+  "students": 10000,
+  "students_2024": 2979039,
+  "range_scale": 0.8191483020782471
+ }
+}

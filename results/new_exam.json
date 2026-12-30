@@ -1,0 +1,839 @@
+{
+ "ENEM 2024": {
+  "questions": 184,
+  "per_student": 179.0,
+  "spread": 76.1,
+  "one_click_100": {
+   "20": {
+    "match": 0.945,
+    "match_low": 0.944,
+    "match_high": 0.944,
+    "avg_error": 19.47,
+    "bias": -1.174,
+    "rank_error": 7.354,
+    "in_range": 71.76,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9441,
+    0.9479,
+    0.9457,
+    0.9413,
+    0.9462
+   ],
+   "seconds": 0.2
+  },
+  "one_click_200": {
+   "20": {
+    "match": 0.9499,
+    "match_low": 0.9486,
+    "match_high": 0.9486,
+    "avg_error": 18.814,
+    "bias": -1.744,
+    "rank_error": 7.042,
+    "in_range": 73.56,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9524,
+    0.9503,
+    0.9481,
+    0.9488,
+    0.9499
+   ],
+   "seconds": 0.3
+  },
+  "one_click_500": {
+   "5": {
+    "match": 0.8432,
+    "match_low": 0.837,
+    "match_high": 0.837,
+    "avg_error": 31.64,
+    "bias": -0.878,
+    "rank_error": 12.21,
+    "in_range": 71.34,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "10": {
+    "match": 0.9147,
+    "match_low": 0.9114,
+    "match_high": 0.9114,
+    "avg_error": 24.004,
+    "bias": -0.58,
+    "rank_error": 9.192,
+    "in_range": 73.36,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "15": {
+    "match": 0.9417,
+    "match_low": 0.9411,
+    "match_high": 0.9411,
+    "avg_error": 20.002,
+    "bias": -0.566,
+    "rank_error": 7.59,
+    "in_range": 75.26,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "20": {
+    "match": 0.9551,
+    "match_low": 0.9549,
+    "match_high": 0.9549,
+    "avg_error": 17.572,
+    "bias": -0.402,
+    "rank_error": 6.624,
+    "in_range": 76.8,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "30": {
+    "match": 0.9689,
+    "match_low": 0.9686,
+    "match_high": 0.9686,
+    "avg_error": 14.64,
+    "bias": -0.136,
+    "rank_error": 5.494,
+    "in_range": 80.14,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.956,
+    0.9525,
+    0.9565,
+    0.9557,
+    0.9549
+   ],
+   "seconds": 0.7
+  },
+  "one_click_1000": {
+   "20": {
+    "match": 0.9559,
+    "match_low": 0.9549,
+    "match_high": 0.9549,
+    "avg_error": 17.3833,
+    "bias": 0.3767,
+    "rank_error": 6.58,
+    "in_range": 77.5,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9565,
+    0.9569,
+    0.9543
+   ],
+   "seconds": 0.8
+  },
+  "one_click_3000": {
+   "20": {
+    "match": 0.9591,
+    "match_low": 0.9595,
+    "match_high": 0.9595,
+    "avg_error": 16.69,
+    "bias": 0.54,
+    "rank_error": 6.31,
+    "in_range": 79.8,
+    "spread": 75.3,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9591
+   ],
+   "seconds": 1.2
+  },
+  "one_click_random": {
+   "10": {
+    "match": 0.7583,
+    "match_low": 0.7432,
+    "match_high": 0.7744,
+    "avg_error": 38.85,
+    "bias": -0.13,
+    "rank_error": 15.38,
+    "in_range": 72.6,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.8523,
+    "match_low": 0.8418,
+    "match_high": 0.8629,
+    "avg_error": 31.16,
+    "bias": 0.43,
+    "rank_error": 12.39,
+    "in_range": 74.1,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9009,
+    "match_low": 0.8941,
+    "match_high": 0.9074,
+    "avg_error": 26.01,
+    "bias": 0.21,
+    "rank_error": 10.34,
+    "in_range": 76.8,
+    "spread": 75.3,
+    "students": 3000
+   }
+  },
+  "official_30000": {
+   "5": {
+    "match": 0.846,
+    "match_low": 0.8342,
+    "match_high": 0.8585,
+    "avg_error": 31.1,
+    "bias": -0.57,
+    "rank_error": 12.16,
+    "in_range": 74.1,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "10": {
+    "match": 0.9209,
+    "match_low": 0.9146,
+    "match_high": 0.9273,
+    "avg_error": 22.99,
+    "bias": -2.92,
+    "rank_error": 8.93,
+    "in_range": 75.6,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "15": {
+    "match": 0.9486,
+    "match_low": 0.9445,
+    "match_high": 0.9527,
+    "avg_error": 18.79,
+    "bias": -2.79,
+    "rank_error": 7.33,
+    "in_range": 77.9,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.9617,
+    "match_low": 0.9586,
+    "match_high": 0.965,
+    "avg_error": 16.24,
+    "bias": -3.17,
+    "rank_error": 6.33,
+    "in_range": 80.1,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9759,
+    "match_low": 0.974,
+    "match_high": 0.9777,
+    "avg_error": 12.92,
+    "bias": -3.05,
+    "rank_error": 5.01,
+    "in_range": 83.5,
+    "spread": 75.3,
+    "students": 3000
+   }
+  },
+  "official_random": {
+   "10": {
+    "match": 0.7586,
+    "match_low": 0.7437,
+    "match_high": 0.7751,
+    "avg_error": 38.87,
+    "bias": -0.5,
+    "rank_error": 15.4,
+    "in_range": 72.8,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.8549,
+    "match_low": 0.8445,
+    "match_high": 0.8654,
+    "avg_error": 30.92,
+    "bias": -0.88,
+    "rank_error": 12.31,
+    "in_range": 73.9,
+    "spread": 75.3,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9033,
+    "match_low": 0.8966,
+    "match_high": 0.9097,
+    "avg_error": 25.68,
+    "bias": -1.57,
+    "rank_error": 10.25,
+    "in_range": 76.6,
+    "spread": 75.3,
+    "students": 3000
+   }
+  }
+ },
+ "PISA 2022": {
+  "questions": 609,
+  "per_student": 66.0,
+  "spread": 97.1,
+  "one_click_100": {
+   "20": {
+    "match": 0.9086,
+    "match_low": 0.9076,
+    "match_high": 0.9076,
+    "avg_error": 33.72,
+    "bias": -10.31,
+    "rank_error": 9.656,
+    "in_range": 70.4,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9143,
+    0.9027,
+    0.9126,
+    0.9071,
+    0.9063
+   ],
+   "seconds": 0.6
+  },
+  "one_click_200": {
+   "20": {
+    "match": 0.9198,
+    "match_low": 0.9208,
+    "match_high": 0.9208,
+    "avg_error": 31.012,
+    "bias": -5.976,
+    "rank_error": 8.816,
+    "in_range": 72.68,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9187,
+    0.9202,
+    0.9237,
+    0.9213,
+    0.9152
+   ],
+   "seconds": 0.9
+  },
+  "one_click_500": {
+   "5": {
+    "match": 0.8235,
+    "match_low": 0.8199,
+    "match_high": 0.8199,
+    "avg_error": 43.876,
+    "bias": -2.292,
+    "rank_error": 12.76,
+    "in_range": 71.08,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "10": {
+    "match": 0.89,
+    "match_low": 0.8879,
+    "match_high": 0.8879,
+    "avg_error": 35.35,
+    "bias": -2.098,
+    "rank_error": 10.128,
+    "in_range": 72.38,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "15": {
+    "match": 0.916,
+    "match_low": 0.9152,
+    "match_high": 0.9152,
+    "avg_error": 31.0,
+    "bias": -1.454,
+    "rank_error": 8.812,
+    "in_range": 73.9,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "20": {
+    "match": 0.9293,
+    "match_low": 0.9292,
+    "match_high": 0.9292,
+    "avg_error": 28.596,
+    "bias": -1.204,
+    "rank_error": 8.116,
+    "in_range": 75.18,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "30": {
+    "match": 0.9423,
+    "match_low": 0.9429,
+    "match_high": 0.9429,
+    "avg_error": 25.87,
+    "bias": -0.854,
+    "rank_error": 7.324,
+    "in_range": 76.72,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9302,
+    0.9293,
+    0.9288,
+    0.9286,
+    0.9298
+   ],
+   "seconds": 2.0
+  },
+  "one_click_1000": {
+   "20": {
+    "match": 0.9344,
+    "match_low": 0.9345,
+    "match_high": 0.9345,
+    "avg_error": 27.5233,
+    "bias": -0.12,
+    "rank_error": 7.78,
+    "in_range": 75.9333,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9334,
+    0.935,
+    0.9348
+   ],
+   "seconds": 2.6
+  },
+  "one_click_3000": {
+   "20": {
+    "match": 0.94,
+    "match_low": 0.9386,
+    "match_high": 0.9386,
+    "avg_error": 26.45,
+    "bias": 1.73,
+    "rank_error": 7.47,
+    "in_range": 80.6,
+    "spread": 97.8,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.94
+   ],
+   "seconds": 3.8
+  },
+  "one_click_random": {
+   "10": {
+    "match": 0.8367,
+    "match_low": 0.8273,
+    "match_high": 0.8467,
+    "avg_error": 43.02,
+    "bias": 1.6,
+    "rank_error": 12.6,
+    "in_range": 79.3,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.9075,
+    "match_low": 0.9021,
+    "match_high": 0.9137,
+    "avg_error": 33.06,
+    "bias": 1.75,
+    "rank_error": 9.52,
+    "in_range": 80.6,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9308,
+    "match_low": 0.9264,
+    "match_high": 0.9358,
+    "avg_error": 28.54,
+    "bias": 2.02,
+    "rank_error": 8.14,
+    "in_range": 80.8,
+    "spread": 97.8,
+    "students": 3000
+   }
+  },
+  "official_30000": {
+   "5": {
+    "match": 0.8667,
+    "match_low": 0.858,
+    "match_high": 0.8761,
+    "avg_error": 38.42,
+    "bias": 1.69,
+    "rank_error": 11.06,
+    "in_range": 71.8,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "10": {
+    "match": 0.9174,
+    "match_low": 0.9125,
+    "match_high": 0.9234,
+    "avg_error": 30.79,
+    "bias": 1.82,
+    "rank_error": 8.79,
+    "in_range": 75.9,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "15": {
+    "match": 0.9364,
+    "match_low": 0.9326,
+    "match_high": 0.9411,
+    "avg_error": 27.29,
+    "bias": 1.45,
+    "rank_error": 7.73,
+    "in_range": 77.8,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.9451,
+    "match_low": 0.9422,
+    "match_high": 0.9493,
+    "avg_error": 25.09,
+    "bias": 1.28,
+    "rank_error": 7.09,
+    "in_range": 79.1,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9529,
+    "match_low": 0.9498,
+    "match_high": 0.9564,
+    "avg_error": 23.17,
+    "bias": 1.2,
+    "rank_error": 6.53,
+    "in_range": 81.0,
+    "spread": 97.8,
+    "students": 3000
+   }
+  },
+  "official_random": {
+   "10": {
+    "match": 0.8419,
+    "match_low": 0.8323,
+    "match_high": 0.8516,
+    "avg_error": 42.26,
+    "bias": 1.04,
+    "rank_error": 12.37,
+    "in_range": 71.7,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.9121,
+    "match_low": 0.907,
+    "match_high": 0.9178,
+    "avg_error": 32.17,
+    "bias": 1.34,
+    "rank_error": 9.25,
+    "in_range": 75.7,
+    "spread": 97.8,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9339,
+    "match_low": 0.9296,
+    "match_high": 0.9383,
+    "avg_error": 27.8,
+    "bias": 1.59,
+    "rank_error": 7.94,
+    "in_range": 77.6,
+    "spread": 97.8,
+    "students": 3000
+   }
+  },
+  "inside_country": {
+   "countries": 68,
+   "median": 0.93,
+   "lowest": 0.835,
+   "highest": 0.96
+  }
+ },
+ "PISA 2022 Maths": {
+  "questions": 230,
+  "per_student": 28.0,
+  "spread": 97.6,
+  "one_click_100": {
+   "20": {
+    "match": 0.9346,
+    "match_low": 0.9382,
+    "match_high": 0.9382,
+    "avg_error": 28.54,
+    "bias": -6.458,
+    "rank_error": 8.198,
+    "in_range": 75.9,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9347,
+    0.9375,
+    0.934,
+    0.9327,
+    0.9343
+   ],
+   "seconds": 0.3
+  },
+  "one_click_200": {
+   "20": {
+    "match": 0.9433,
+    "match_low": 0.9456,
+    "match_high": 0.9456,
+    "avg_error": 26.178,
+    "bias": -4.722,
+    "rank_error": 7.432,
+    "in_range": 79.72,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.945,
+    0.9409,
+    0.9434,
+    0.9462,
+    0.9412
+   ],
+   "seconds": 0.4
+  },
+  "one_click_500": {
+   "5": {
+    "match": 0.8559,
+    "match_low": 0.8541,
+    "match_high": 0.8541,
+    "avg_error": 39.788,
+    "bias": -1.088,
+    "rank_error": 11.484,
+    "in_range": 71.1,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "10": {
+    "match": 0.915,
+    "match_low": 0.9171,
+    "match_high": 0.9171,
+    "avg_error": 31.378,
+    "bias": -0.63,
+    "rank_error": 8.966,
+    "in_range": 72.8,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "15": {
+    "match": 0.9372,
+    "match_low": 0.9395,
+    "match_high": 0.9395,
+    "avg_error": 27.158,
+    "bias": -0.572,
+    "rank_error": 7.716,
+    "in_range": 75.0,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "20": {
+    "match": 0.9473,
+    "match_low": 0.9495,
+    "match_high": 0.9495,
+    "avg_error": 24.972,
+    "bias": -0.744,
+    "rank_error": 7.084,
+    "in_range": 76.88,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "30": {
+    "match": 0.9527,
+    "match_low": 0.955,
+    "match_high": 0.955,
+    "avg_error": 23.756,
+    "bias": -1.396,
+    "rank_error": 6.742,
+    "in_range": 78.16,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9471,
+    0.9463,
+    0.9472,
+    0.9489,
+    0.947
+   ],
+   "seconds": 0.9
+  },
+  "one_click_1000": {
+   "20": {
+    "match": 0.9503,
+    "match_low": 0.9522,
+    "match_high": 0.9522,
+    "avg_error": 24.1833,
+    "bias": 0.44,
+    "rank_error": 6.8633,
+    "in_range": 79.0667,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9497,
+    0.9512,
+    0.95
+   ],
+   "seconds": 1.2
+  },
+  "one_click_3000": {
+   "20": {
+    "match": 0.9541,
+    "match_low": 0.957,
+    "match_high": 0.957,
+    "avg_error": 23.24,
+    "bias": 0.14,
+    "rank_error": 6.54,
+    "in_range": 80.9,
+    "spread": 98.1,
+    "students": 3000.0
+   },
+   "match_runs": [
+    0.9541
+   ],
+   "seconds": 1.6
+  },
+  "one_click_random": {
+   "10": {
+    "match": 0.8704,
+    "match_low": 0.862,
+    "match_high": 0.878,
+    "avg_error": 38.31,
+    "bias": -2.31,
+    "rank_error": 11.26,
+    "in_range": 77.5,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.94,
+    "match_low": 0.9351,
+    "match_high": 0.9431,
+    "avg_error": 26.66,
+    "bias": -0.43,
+    "rank_error": 7.64,
+    "in_range": 80.8,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.9581,
+    "match_low": 0.9549,
+    "match_high": 0.9607,
+    "avg_error": 22.26,
+    "bias": 0.06,
+    "rank_error": 6.28,
+    "in_range": 82.1,
+    "spread": 98.1,
+    "students": 3000
+   }
+  },
+  "official_30000": {
+   "5": {
+    "match": 0.8914,
+    "match_low": 0.8824,
+    "match_high": 0.8992,
+    "avg_error": 34.78,
+    "bias": 0.5,
+    "rank_error": 10.04,
+    "in_range": 69.6,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "10": {
+    "match": 0.9359,
+    "match_low": 0.9307,
+    "match_high": 0.9401,
+    "avg_error": 27.46,
+    "bias": 1.35,
+    "rank_error": 7.81,
+    "in_range": 73.1,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "15": {
+    "match": 0.9517,
+    "match_low": 0.9477,
+    "match_high": 0.9548,
+    "avg_error": 23.87,
+    "bias": 0.68,
+    "rank_error": 6.78,
+    "in_range": 77.0,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.959,
+    "match_low": 0.9559,
+    "match_high": 0.9615,
+    "avg_error": 21.9,
+    "bias": 0.56,
+    "rank_error": 6.2,
+    "in_range": 78.9,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.963,
+    "match_low": 0.9605,
+    "match_high": 0.9652,
+    "avg_error": 20.94,
+    "bias": 0.31,
+    "rank_error": 5.93,
+    "in_range": 80.0,
+    "spread": 98.1,
+    "students": 3000
+   }
+  },
+  "official_random": {
+   "10": {
+    "match": 0.8755,
+    "match_low": 0.8669,
+    "match_high": 0.8837,
+    "avg_error": 37.75,
+    "bias": -0.85,
+    "rank_error": 11.08,
+    "in_range": 66.5,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "20": {
+    "match": 0.9452,
+    "match_low": 0.9409,
+    "match_high": 0.9485,
+    "avg_error": 25.52,
+    "bias": 0.11,
+    "rank_error": 7.31,
+    "in_range": 75.8,
+    "spread": 98.1,
+    "students": 3000
+   },
+   "30": {
+    "match": 0.963,
+    "match_low": 0.9605,
+    "match_high": 0.9652,
+    "avg_error": 20.94,
+    "bias": 0.31,
+    "rank_error": 5.93,
+    "in_range": 80.0,
+    "spread": 98.1,
+    "students": 3000
+   }
+  },
+  "inside_country": {
+   "countries": 68,
+   "median": 0.947,
+   "lowest": 0.798,
+   "highest": 0.97
+  }
+ }
+}

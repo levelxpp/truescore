@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Rank in 20</title>
+<meta name="claude:search" content="A short adaptive test that asks 20 questions and predicts the score of a full 180-question exam. Visitors take the test in English, watch it work on real anonymous students, see how accurate it was year by year, or upload their own exam results and train a test for it in the browser. Looks like a pink optical answer sheet filled in with pencil.">
+<meta name="description" content="Answer 20 questions and see your score in a 180-question exam. Learnt from Brazil's national exam, tested on years it had never seen.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#top" class="logo">Rank in 20</a><nav aria-label="Sections"><a href="#test">Take the test</a><a href="#proof">Accuracy</a><a href="#yours">Your exam</a><a href="#how">How it works</a></nav></header>
+<main id="top">
+<section class="band sheet-band"><div class="wrap hero">
+  <div class="lead"><h1>20 questions tell you the score of a 180-question exam</h1>
+    <p id="heroText">The test picks each question from what your last answers showed. It learnt from 86 million answers in Brazil's national exam, ENEM, and was tested on years it had never seen.</p>
+    <p class="row"><a class="btn" href="#test" id="goTest">Take the test</a><button class="btn quiet" id="another" type="button">Watch another student</button></p>
+    <div class="fun"><p class="cap" id="replayCap" aria-live="polite">A real student of ENEM 2024</p><svg id="funnel" role="img" aria-label="The predicted score range gets narrower with every question"></svg></div>
+  </div>
+  <div class="paper"><p class="cap">Answer sheet of this student: <span id="asked">0</span> of 180 questions used</p><div id="sheet"></div><p class="key"><i class="b r"></i>right <i class="b w"></i>wrong <i class="b"></i>never asked</p></div>
+</div></section>
+
+<section class="band" id="test"><div class="wrap"><h2>Take the test</h2>
+  <div id="intro"><p class="big">20 real ENEM questions, translated into English. Paper and pencil are fine, a calculator is not. It takes about 25 minutes.</p>
+    <p>Your result is a score on the ENEM scale and your place among <span id="normN"></span> students who sat the 2024 exam. The questions cover maths, science and humanities. Your languages score is estimated from the others.</p>
+    <p class="row"><button class="btn" id="start" type="button">Start</button><label class="chk"><input type="checkbox" id="live" checked> Show my range after every question</label></p></div>
+  <div id="run" hidden><div class="two"><div><p class="cap" id="qMeta"></p><p id="qText"></p><div id="opts" role="group" aria-label="Options"></div><p class="row"><button class="btn quiet" id="skip" type="button">I don't know</button></p></div>
+    <div id="liveBox"><p class="cap" id="liveCap" aria-live="polite"></p><svg id="liveChart" role="img" aria-label="Your score range so far"></svg></div></div></div>
+  <div id="done" hidden></div></div></section>
+
+<section class="band sheet-band" id="proof"><div class="wrap"><h2>How accurate it is</h2><div id="proofBody"></div></div></section>
+
+<section class="band" id="yours"><div class="wrap"><h2>Train it on your own exam</h2>
+  <p class="big">Upload the marks of one test. About 500 students are enough. Training runs on this device and nothing is sent anywhere.</p>
+  <div class="two"><div><ol class="steps"><li>Make a CSV file with one row per student and one column per question: 1 for right, 0 for wrong, empty if the student did not get that question.</li><li>If you have a final score, add a column called <code>score</code>. To split subjects, name columns like <code>Physics: Q1</code>.</li><li>Optional: a second CSV with <code>question, text, A, B, C, D, E, answer</code>, so that students can take the test here.</li></ol>
+    <p class="row"><label class="btn" for="file">Choose the marks file</label><input type="file" id="file" accept=".csv,text/csv"><button class="btn quiet" id="sample" type="button">Try with a sample exam</button></p>
+    <p class="row small"><label class="link" for="qfile">Add question texts</label><input type="file" id="qfile" accept=".csv,text/csv"><label class="link" for="tfile">Open a saved test</label><input type="file" id="tfile" accept=".json"><a class="link" href="data/sample-exam.csv" download>Download the sample file</a></p></div>
+    <div><div id="prog" hidden><p class="cap" id="progCap" aria-live="polite"></p><div class="bar"><i id="progBar"></i></div></div><p id="err" role="alert"></p><p id="emptyNote" class="soft">Your accuracy report appears here: how close the short test came to the real scores of students it had not seen.</p></div></div>
+  <div id="report"></div></div></section>
+
+<section class="band sheet-band" id="how"><div class="wrap"><h2>How it works</h2>
+  <div class="cols"><div><h3>It learns the questions</h3><p>From past students, it learns how likely a student of each level is to get a question right. For ENEM, a small neural network learnt this from <span id="nAns"></span> real answers. It sees a question's published difficulty numbers, not which question it is, so it also works on a new year's paper.</p></div>
+  <div><h3>It compares you with model students</h3><p>The test holds 3,800 model students drawn from real score records. Every answer you give makes the ones who would have answered like you count more. Your score is their weighted average, and your range is their spread.</p></div>
+  <div><h3>It asks what helps most</h3><p>For every unused question, it works out how much the answer would narrow your range, and asks the best one. Strong students quickly get hard questions and weak students get easier ones.</p></div></div>
+  <h3>What it cannot do</h3><ul class="limits" id="limits"></ul>
+  <p class="soft">Data: ENEM records of INEP, prepared by Pedro Mantovani (<a href="https://zenodo.org/records/20130840">Zenodo 20130840</a>, CC BY 4.0); question tables (<a href="https://zenodo.org/records/18801899">Zenodo 18801899</a>, CC BY 4.0); PISA 2022, <a href="https://www.oecd.org/en/data/datasets/pisa-2022-database.html">OECD</a>. Student records carry no names or numbers. English translations are ours, not official.</p></div></section>
+</main>
+<script src="engine.js"></script><script src="data/results.js"></script><script src="data/replay.js"></script><script src="data/demo.js"></script><script src="app.js"></script></body></html>

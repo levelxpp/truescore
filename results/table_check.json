@@ -1,0 +1,354 @@
+{
+ "2009": {
+  "LC": {
+   "match": 0.996,
+   "average_gap": 1.3,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.993,
+   "average_gap": 1.2,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.996,
+   "average_gap": 1.2,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.997,
+   "average_gap": 0.8,
+   "usable": true
+  }
+ },
+ "2010": {
+  "LC": {
+   "match": 0.991,
+   "average_gap": 1.9,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.995,
+   "average_gap": 1.7,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.992,
+   "average_gap": 1.7,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.992,
+   "average_gap": 2.1,
+   "usable": true
+  }
+ },
+ "2011": {
+  "LC": {
+   "match": 0.985,
+   "average_gap": 1.7,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.992,
+   "average_gap": 1.6,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.436,
+   "average_gap": 9.0,
+   "usable": false
+  },
+  "MT": {
+   "match": 0.99,
+   "average_gap": 2.2,
+   "usable": true
+  }
+ },
+ "2012": {
+  "LC": {
+   "match": 0.946,
+   "average_gap": 4.0,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.97,
+   "average_gap": 3.1,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.972,
+   "average_gap": 2.3,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.964,
+   "average_gap": 3.0,
+   "usable": true
+  }
+ },
+ "2013": {
+  "LC": {
+   "match": 0.976,
+   "average_gap": 2.3,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.983,
+   "average_gap": 1.9,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.977,
+   "average_gap": 2.0,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.689,
+   "average_gap": 5.7,
+   "usable": false
+  }
+ },
+ "2014": {
+  "LC": {
+   "match": 0.985,
+   "average_gap": 2.4,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.98,
+   "average_gap": 3.1,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.951,
+   "average_gap": 2.4,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.974,
+   "average_gap": 1.8,
+   "usable": true
+  }
+ },
+ "2015": {
+  "LC": {
+   "match": 0.984,
+   "average_gap": 2.2,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.973,
+   "average_gap": 3.0,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.973,
+   "average_gap": 2.4,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.969,
+   "average_gap": 1.9,
+   "usable": true
+  }
+ },
+ "2016": {
+  "LC": {
+   "match": 0.988,
+   "average_gap": 2.2,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.98,
+   "average_gap": 2.6,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.94,
+   "average_gap": 1.9,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.964,
+   "average_gap": 2.0,
+   "usable": true
+  }
+ },
+ "2017": {
+  "LC": {
+   "match": 0.983,
+   "average_gap": 2.1,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.323,
+   "average_gap": 8.7,
+   "usable": false
+  },
+  "CN": {
+   "match": 0.36,
+   "average_gap": 8.1,
+   "usable": false
+  },
+  "MT": {
+   "match": 0.444,
+   "average_gap": 8.0,
+   "usable": false
+  }
+ },
+ "2018": {
+  "LC": {
+   "match": 0.991,
+   "average_gap": 1.4,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.98,
+   "average_gap": 2.4,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.933,
+   "average_gap": 2.1,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.986,
+   "average_gap": 1.5,
+   "usable": true
+  }
+ },
+ "2019": {
+  "LC": {
+   "match": 0.986,
+   "average_gap": 2.2,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.984,
+   "average_gap": 2.0,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.964,
+   "average_gap": 1.9,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.532,
+   "average_gap": 7.3,
+   "usable": false
+  }
+ },
+ "2020": {
+  "LC": {
+   "match": 0.983,
+   "average_gap": 2.8,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.974,
+   "average_gap": 2.7,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.969,
+   "average_gap": 2.5,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.972,
+   "average_gap": 2.3,
+   "usable": true
+  }
+ },
+ "2021": {
+  "LC": {
+   "match": 0.992,
+   "average_gap": 1.7,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.986,
+   "average_gap": 1.8,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.98,
+   "average_gap": 2.0,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.954,
+   "average_gap": 2.4,
+   "usable": true
+  }
+ },
+ "2022": {
+  "LC": {
+   "match": 0.991,
+   "average_gap": 1.7,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.993,
+   "average_gap": 1.5,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.976,
+   "average_gap": 2.0,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.984,
+   "average_gap": 2.1,
+   "usable": true
+  }
+ },
+ "2023": {
+  "LC": {
+   "match": 0.99,
+   "average_gap": 2.3,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.988,
+   "average_gap": 1.9,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.989,
+   "average_gap": 1.8,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.986,
+   "average_gap": 2.9,
+   "usable": true
+  }
+ },
+ "2024": {
+  "LC": {
+   "match": 0.993,
+   "average_gap": 1.6,
+   "usable": true
+  },
+  "CH": {
+   "match": 0.989,
+   "average_gap": 1.7,
+   "usable": true
+  },
+  "CN": {
+   "match": 0.983,
+   "average_gap": 1.6,
+   "usable": true
+  },
+  "MT": {
+   "match": 0.965,
+   "average_gap": 2.4,
+   "usable": true
+  }
+ }
+}
